@@ -1,9 +1,34 @@
 import React, { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMagnifyingGlass, faBars, faTimes } from '@fortawesome/free-solid-svg-icons';
+import { Link } from '@tanstack/react-router';
 
-const Navbar = ({ Navtag }) => {
+const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+ let Navtag=[{
+ 
+   item:"Home",
+   path:"/home",
+ },
+ {
+  item:"Projects",
+  path:"/projects",
+ },
+ {
+ 
+   item:"Blogs",
+   path:"/blogs",
+ },
+ {
+  item:"Certificates",
+  path:"/certificates",
+ },
+ {
+ 
+   item:"Contact Us",
+   path:"/contact",
+ },
+]
 
   return (
     <div className="fixed z-50 w-full">
@@ -19,12 +44,13 @@ const Navbar = ({ Navtag }) => {
         <div className="hidden md:flex items-center">
           <ul className="flex gap-10 mr-7">
             {Navtag.map((tag) => (
-              <li
+              <Link 
                 key={tag}
-                className="cursor-pointer text-stone-800 font-medium hover:text-gray-600 text-sm"
+                to={tag.path}
+                className="cursor-pointer text-stone-800 font-semibold hover:text-gray-600 text-sm"
               >
-                {tag}
-              </li>
+                {tag.item}
+              </Link>
             ))}
           </ul>
           <div className="ml-4 text-sm h-8 w-8 rounded-full text-stone-900 bg-stone-300 flex justify-center items-center cursor-pointer">

@@ -49,6 +49,27 @@ const Blog = () => {
           />
         </div>
       </div>
+      <div className="flex flex-col lg:flex-row gap-6 mt-12 ml-10 items-center lg:items-start">
+        <div className="flex-1">
+          <p className="text-[21px] font-semibold cursor-pointer">
+            The Power of Technology: Shaping the Future of Our World
+
+          </p>
+          <p className="mt-4 text-blue-600 text-[14px] leading-relaxed">
+            Technology has become an inseparable part of our daily lives. From the smartphones in our hands to artificial intelligence revolutionizing industries,...
+          </p>
+          <button className="mt-5 bg-stone-200 text-[12px] font-semibold px-4 py-2 rounded-3xl hover:bg-stone-300 cursor-pointer">
+            Read More..
+          </button>
+        </div>
+        <div className="flex-shrink-0">
+          <img
+            src="./tec.png"
+            alt="reactpost"
+            className="w-full lg:w-[500px] h-auto max-h-[250px] rounded-2xl object-cover cursor-pointer"
+          />
+        </div>
+        </div>
     </div>
   );
 };

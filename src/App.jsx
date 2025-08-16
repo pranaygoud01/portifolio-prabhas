@@ -8,11 +8,11 @@ import Blog from './components/Blog';
 import Certificates from './components/Certificates';
 import Footer from './components/Footer';
 function App() {
-  let navTag=['Home','Projects','Certificates','Blogs','Contact Us'];
-  let footer=['• Linkedin','• Github','• Instagram','• Blogs','• Contact'];
+ 
+  
   return (
     <div>
-   <Navbar Navtag={navTag}></Navbar>
+   <Navbar ></Navbar>
    <Body></Body>
    <br/>
    <Experiencebar></Experiencebar>
@@ -23,7 +23,7 @@ function App() {
    <br/>
    <Certificates/>
    <br/>
-   <Footer items={footer}/>
+   <Footer />
  </div>
   );
 }
